@@ -55,7 +55,7 @@ Click on the green button and click on `Download zip` or you can always use this
 
 After downloading syrics, rename the file `sample_config.json` to `config.json`, now you can set all your preferences inside config.json.
 
-# 2 - Installing
+# Installing
 ## Linux:
 ```
 sudo apt update
@@ -77,13 +77,13 @@ pip install -r requirements.txt
 brew install python 
 pip3 install -r requirements.txt
 ```
-Windows:
+## Windows:
 > Now install a stable Python 3.6+ release from https://www.python.org/downloads/windows/ and remember to install the right x64 or x86 according to your PC. Make sure to check the box `Add Python 3.6 to the PATH!`
 Then run the below command in CMD/Powershell:
 ```
 pip install -r requirements.txt
 ```
-3 - Updating
+# Updating
 
 If you used the [Recommended installation way](https://github.com/akashrchandran/syrics/wiki/#recommended) you can easily update your existing installation (all your created sessions will still be intact, so you don't need to create new ones):
 ```
