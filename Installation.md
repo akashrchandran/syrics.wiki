@@ -85,11 +85,11 @@ pip install -r requirements.txt
 ```
 # Updating
 
+## Using Git
 If you used the [Recommended installation way](https://github.com/akashrchandran/syrics/wiki/#recommended) you can easily update your existing installation (all your created sessions will still be intact, so you don't need to create new ones):
 ```
-cd [the folder you downloaded RedSea in]
-cd RedSea
 git pull
 pip install -r requirements.txt
 ```
+## Non-git
 If you have used the [Alternative installation way](https://github.com/akashrchandran/syrics/wiki/#alternative-without-using-git), then just download the same zip again and copy the `config.json` from the old to new.
