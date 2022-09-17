@@ -92,4 +92,4 @@ git pull
 pip install -r requirements.txt
 ```
 ## Non-git
-If you have used the [Alternative installation way](https://github.com/akashrchandran/syrics/wiki/#alternative-without-using-git), then just download the same zip again and copy the `config.json` from the old to new.
+If you have used the [Alternative installation way](https://github.com/akashrchandran/syrics/wiki/Installation#alternative-without-using-git), then just download the same zip again and copy the `config.json` from the old to new.
