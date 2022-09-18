@@ -2,20 +2,20 @@
 To obtain the cookies, these different methods can be used:
 
 **Do make sure are logged in on [Spotify](https://open.spotify.com) and then use any methods below**
-#### 1. Using cookies editor extension
+## 1. Using cookies editor extension
 
 _Using any extensions like [Cookie-Editor](https://cookie-editor.cgagnier.ca/#download) can easily help you find it_
 
 ![Cookie-Editor](https://ik.imagekit.io/gyzvlawdz/Projects/syrics/osNXu7757H_LpeH0rfPQ.png)
 
-#### 2. Chromium based browser
+## 2. Chromium based browser
 1. Make sure you are connected on `https://open.spotify.com`
 2. Open the url `chrome://settings/cookies/detail?site=spotify.com` or `edge://settings/cookies/detail?site=spotify.com` based on your browser.
 3. Copy the content from sp_dc cookies
 
 ![Chrome_Based_Browser](https://ik.imagekit.io/gyzvlawdz/Projects/syrics/msedge_cdZLsj3pIE_90y-wyR7Y.png)
 
-#### 3. Developer Tools
+## 3. Developer Tools
 _Chromium based_
 1. Make sure `https://open.spotify.com` is opened and you are connected.
 2. Press Command+Option+I (Mac) or Control+Shift+I or F12. This should open the developer tools menu of your browser.
@@ -32,7 +32,7 @@ _Firefox_
 4. Select the Cookies sub-menu and then `https://open.spotify.com`
 6. Find the sp_dc and copy the value
 
-#### 4. For Android phone users
+## 4. For Android phone users
 > Download [Kiwi browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser)
 1. Make sure `https://open.spotify.com` is opened and you are connected
 2. copy this url and open it in kiwi `kiwi://settings/cookies/detail?site=spotify.com`
