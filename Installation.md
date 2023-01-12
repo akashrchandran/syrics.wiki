@@ -12,7 +12,7 @@ sudo apt install python3 python3-pip
 ## Termux:
 ```
 apt update
-pkg update
+apt upgrade
 pkg install python
 ```
 
