@@ -3,5 +3,5 @@ __This tool is provided only for educational purposes, I am no way related or pa
 
 <div align="centre">
 Built with ❤️ in INDIA
-</div
+</div>
 
