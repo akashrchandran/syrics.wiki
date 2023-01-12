@@ -1,3 +1,6 @@
+# This Installation method is no longer supported, please visit the new installation page.
+> This may work for the [old version branch](https://github.com/akashrchandran/syrics/tree/old_version). It should work fine but I won't be able to support that version any longer.
+
 Let's try to install syrics on your local machine
 
 # Downloading
