@@ -26,3 +26,52 @@ _Default values of config are:_
 | synced_lyrics        | Download synced lyrics that is lyrics with timestamp.                                    |
 | force_download       | Skips checking if it's already downloaded and available in local storage.                |
 | force_synced         | Only download lyrics if they available in synced format in Spotify.                      |
+
+------------------------------------------------------------------------------------------------------------------
+## Album Format
+Format variables are `{name}`, `{artists}`, `{label}`, `{release_date}`, `{total_tracks}`, `{popularity}`, `{uri}`, `{id}`.
+
+> __Don't forget to add curly brackets in the variables otherwise they will consider as strings and won't be formatted.__
+
+* `{popularity}` is an extremely important value that Spotify uses internally to rank all artists and tracks on a scale from 0 to 100.
+* `{uri}` and `{id}` are unique values used by Spotify, to identify the album.
+
+`album_folder_name` is config key which used to set album name format.
+
+_defaults to:_
+```json
+"album_folder_name": "{name} - {artists}"
+```
+
+## Playlist Format
+Format variables are `{name}`, `{owner}`, `{description}`, `{total_tracks}`, `{collaborative}`, `{uri}`, `{id}`.
+
+> __Don't forget to add curly brackets in the variables otherwise they will consider as strings and won't be formatted.__
+
+* `{owner}` is the name of the person who created the playlist.
+* `{description}` is description about the playlist provided by the owner.
+* `{collaborative}` if the playlist is collaborative then it will add `[C]`.
+* `{uri}` and `{id}` are unique values used by Spotify, to identify the playlist.
+
+`play_folder_name` is config key which used to set album name format.
+
+_defaults to:_
+```json
+"play_folder_name": "{name} - {owner}"
+```
+
+## Track Format
+Format variables are `{name}`, `{artists}`, `{album_artist}`, `{album_name}`, `{explicit}`, `{track_number}`, `{release_date}`, `{total_tracks}`, `{disc_number}`, `{popularity}`, `{uri}`, `{id}`.
+
+> __Don't forget to add curly brackets in the variables otherwise they will consider as strings and won't be formatted.__
+
+* `{explicit}` if the track is explicit then it will add `[E]`.
+* `{popularity}` is an extremely important value that Spotify uses internally to rank all artists and tracks on a scale from 0 to 100.
+* `{uri}` and `{id}` are unique values used by Spotify, to identify the track.
+
+`file_name` is config key which used to set track name format.
+
+_defaults to:_
+```json
+"file_name": "{track_number}. {name}"
+```
