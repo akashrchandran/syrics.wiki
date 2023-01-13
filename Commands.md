@@ -26,13 +26,17 @@ options:
 ## Config
 When you run the program for the first time, it will directly create config and open editing.
 
-> To edit config
+__To edit config__
 ```
 syrics --config
 ```
-> To reset config to default values
+__To reset config to default values__
 ```
 syrics --config reset
+```
+__To open config in notepad or nano text editors__
+```
+syrics --config open
 ```
 > After finding sp_dc you should edit config file and set sp_dc to the value you found.
 
