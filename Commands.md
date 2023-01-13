@@ -45,7 +45,9 @@ __Default values of config__
     "album_folder_name": "{name} - {artists}",
     "play_folder_name": "{name} - {owner}",
     "file_name": "{track_number}. {name}",
-    "synced_lyrics": true
+    "synced_lyrics": true,
+    "force_download": false,
+    "force_synced": false
 }
 ```
 
