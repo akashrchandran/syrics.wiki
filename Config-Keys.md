@@ -61,7 +61,7 @@ _defaults to:_
 ```
 
 ## Track Format
-Format variables are `{name}`, `{artists}`, `{album_artist}`, `{album_name}`, `{explicit}`, `{track_number}`, `{release_date}`, `{total_tracks}`, `{disc_number}`, `{popularity}`, `{uri}`, `{id}`.
+Format variables are `{name}`, `{artist}`, `{album_artist}`, `{album_name}`, `{explicit}`, `{track_number}`, `{release_date}`, `{total_tracks}`, `{disc_number}`, `{popularity}`, `{uri}`, `{id}`.
 
 > __Don't forget to add curly brackets in the variables otherwise they will consider as strings and won't be formatted.__
 
